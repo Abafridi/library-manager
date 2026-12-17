@@ -1,0 +1,24 @@
+# Executables and object files
+/library
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dSYM/
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Build directories and release archives
+/build/
+/dist/
+*.zip
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
